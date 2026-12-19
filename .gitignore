@@ -1,0 +1,4 @@
+build/
+*.apk
+!qr-logo-maker/QRLogo.apk
+.DS_Store

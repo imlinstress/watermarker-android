@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Watermarker v1.0.0</string>
+    <string name="title">Watermarker v1.0.0</string>
+    <string name="label_watermark">WATERMARK IMAGE</string>
+    <string name="label_source">SOURCE</string>
+    <string name="label_folder">FOLDER</string>
+    <string name="label_images">IMAGES</string>
+    <string name="label_settings">WATERMARK SETTINGS</string>
+    <string name="label_opacity">Opacity</string>
+    <string name="label_size">Watermark Size</string>
+    <string name="label_text_size">Text Size</string>
+    <string name="label_position">Position</string>
+    <string name="no_image">No image selected</string>
+    <string name="no_images">No images selected</string>
+    <string name="no_folder">No folder selected</string>
+    <string name="browse">BROWSE</string>
+    <string name="select">SELECT</string>
+    <string name="btn_start">START</string>
+    <string name="btn_cancel">CANCEL</string>
+    <string name="btn_working">WORKING…</string>
+    <string name="tl">TL</string>
+    <string name="tr">TR</string>
+    <string name="br">BR</string>
+    <string name="bl">BL</string>
+    <string name="c">C</string>
+    <string name="open_results">Open Results Folder</string>
+</resources>
