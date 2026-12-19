@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Watermarker v1.0.1</string>
-    <string name="title">Watermarker v1.0.1</string>
+    <string name="app_name">Watermarker</string>
+    <string name="title">Watermarker</string>
     <string name="label_watermark">WATERMARK IMAGE</string>
     <string name="label_source">SOURCE</string>
     <string name="label_folder">FOLDER</string>
