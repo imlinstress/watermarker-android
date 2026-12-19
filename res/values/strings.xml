@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Watermarker v1.0.0</string>
-    <string name="title">Watermarker v1.0.0</string>
+    <string name="app_name">Watermarker v1.0.1</string>
+    <string name="title">Watermarker v1.0.1</string>
     <string name="label_watermark">WATERMARK IMAGE</string>
     <string name="label_source">SOURCE</string>
     <string name="label_folder">FOLDER</string>
@@ -25,4 +25,6 @@
     <string name="bl">BL</string>
     <string name="c">C</string>
     <string name="open_results">Open Results Folder</string>
+    <string name="btn_reset">RESET</string>
+    <string name="reset_done">Selection cleared</string>
 </resources>

@@ -90,6 +90,7 @@ public class MainActivity extends Activity {
         Button btnWatermark = findViewById(R.id.btn_watermark);
         Button btnFolder    = findViewById(R.id.btn_folder);
         Button btnImages    = findViewById(R.id.btn_images);
+        Button btnReset     = findViewById(R.id.btn_reset);
 
         seekOpacity.setOnSeekBarChangeListener(new SeekBar.OnSeekBarChangeListener() {
             @Override public void onProgressChanged(SeekBar sb, int p, boolean u) {
@@ -123,6 +124,9 @@ public class MainActivity extends Activity {
         });
         btnImages.setOnClickListener(new View.OnClickListener() {
             @Override public void onClick(View v) { pickImages(); }
+        });
+        btnReset.setOnClickListener(new View.OnClickListener() {
+            @Override public void onClick(View v) { resetSelection(); }
         });
         btnStart.setOnClickListener(new View.OnClickListener() {
             @Override public void onClick(View v) { toggleStart(); }
@@ -237,6 +241,22 @@ public class MainActivity extends Activity {
             folderUri = null;
             tvFolder.setText(R.string.no_folder);
         }
+    }
+
+    private void resetSelection() {
+        if (running) {
+            Toast.makeText(this, "Cannot reset while processing", Toast.LENGTH_SHORT).show();
+            return;
+        }
+        folderUri = null;
+        imageUris.clear();
+        tvFolder.setText(R.string.no_folder);
+        tvImages.setText(R.string.no_images);
+        SharedPreferences.Editor e = prefs.edit();
+        e.remove(KEY_FOLDER);
+        e.remove(KEY_IMAGES);
+        e.apply();
+        Toast.makeText(this, R.string.reset_done, Toast.LENGTH_SHORT).show();
     }
 
     private void toggleStart() {
